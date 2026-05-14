@@ -1,0 +1,11 @@
+id,text,expected_sentiment
+1,"Absolutely love this product! It exceeded every expectation I had. The quality is top-notch and it arrived two days early. Will definitely buy again!",POSITIVE
+2,"Best headphones I have ever owned. Crystal clear sound, comfortable fit, and the battery lasts forever. Five stars without hesitation.",POSITIVE
+3,"Incredible value for the price. Works perfectly out of the box and the customer support team was super helpful when I had a question.",POSITIVE
+4,"This laptop has transformed my workflow. Fast, lightweight, and the display is stunning. Cannot recommend it enough to my colleagues.",POSITIVE
+5,"The kids absolutely adore this toy. Safe materials, great build quality, and it keeps them entertained for hours. A wonderful gift!",POSITIVE
+6,"Complete waste of money. Stopped working after three days and the return process is a nightmare. Extremely disappointed.",NEGATIVE
+7,"The worst product I have ever bought. Cheap plastic, terrible instructions, and customer service never responded to my emails.",NEGATIVE
+8,"Do not buy this. It looks nothing like the photos, smells strange, and broke the first time I used it. Requesting a refund immediately.",NEGATIVE
+9,"It is fine, I suppose. Does exactly what it says on the box — nothing more, nothing less. Might work better for someone else.",MIXED
+10,"Shipping was fast but the item itself is a bit smaller than expected. The quality seems decent. Not sure if I would purchase again.",MIXED
